@@ -1,0 +1,702 @@
+{
+  "source": "https://wigiwork.com/browse-tech-talent",
+  "snapshot_date": "2026-11-29",
+  "field_count": 10,
+  "specialisation_count": 104,
+  "fields": [
+    {
+      "id": "software-engineering",
+      "name": "Software Engineering",
+      "url": "https://wigiwork.com/browse-tech-talent/software-engineering",
+      "specialisations": [
+        {
+          "id": "software-engineering/full-stack",
+          "name": "Full Stack",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/full-stack"
+        },
+        {
+          "id": "software-engineering/backend",
+          "name": "Backend",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/backend"
+        },
+        {
+          "id": "software-engineering/frontend",
+          "name": "Frontend",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/frontend"
+        },
+        {
+          "id": "software-engineering/product-engineering",
+          "name": "Product Engineering",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/product-engineering"
+        },
+        {
+          "id": "software-engineering/software-architecture",
+          "name": "Software Architecture",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/software-architecture"
+        },
+        {
+          "id": "software-engineering/solution-architecture",
+          "name": "Solutions Architecture",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/solution-architecture"
+        },
+        {
+          "id": "software-engineering/mobile-development",
+          "name": "Mobile Engineering",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/mobile-development"
+        },
+        {
+          "id": "software-engineering/game-development",
+          "name": "Game Development",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/game-development"
+        },
+        {
+          "id": "software-engineering/low-level-system",
+          "name": "Systems Software",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/low-level-system"
+        },
+        {
+          "id": "software-engineering/embedded-iot",
+          "name": "Embedded & Firmware",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/embedded-iot"
+        },
+        {
+          "id": "software-engineering/developer-experience",
+          "name": "Developer Experience (DX)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/software-engineering/developer-experience"
+        }
+      ]
+    },
+    {
+      "id": "data-ai",
+      "name": "Data & AI",
+      "url": "https://wigiwork.com/browse-tech-talent/data-ai",
+      "specialisations": [
+        {
+          "id": "data-ai/ai-engineering",
+          "name": "AI Engineering",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/ai-engineering"
+        },
+        {
+          "id": "data-ai/generative-ai-llms",
+          "name": "Generative AI & LLMs",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/generative-ai-llms"
+        },
+        {
+          "id": "data-ai/machine-learning-ml",
+          "name": "Machine Learning (ML)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/machine-learning-ml"
+        },
+        {
+          "id": "data-ai/ai-mlops",
+          "name": "MLOps",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/ai-mlops"
+        },
+        {
+          "id": "data-ai/data-science",
+          "name": "Data Science",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/data-science"
+        },
+        {
+          "id": "data-ai/ai-research",
+          "name": "AI Research & Applied Science",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/ai-research"
+        },
+        {
+          "id": "data-ai/nlp-semantics",
+          "name": "Natural Language Processing (NLP)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/nlp-semantics"
+        },
+        {
+          "id": "data-ai/computer-vision",
+          "name": "Computer Vision",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/computer-vision"
+        },
+        {
+          "id": "data-ai/data-engineering",
+          "name": "Data Engineering",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/data-engineering"
+        },
+        {
+          "id": "data-ai/data-architecture",
+          "name": "Data Architecture",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/data-architecture"
+        },
+        {
+          "id": "data-ai/analytics-bi",
+          "name": "Data Analytics & BI",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/analytics-bi"
+        },
+        {
+          "id": "data-ai/data-governance",
+          "name": "Data Governance & Quality",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/data-ai/data-governance"
+        }
+      ]
+    },
+    {
+      "id": "cloud-devops",
+      "name": "Cloud & DevOps",
+      "url": "https://wigiwork.com/browse-tech-talent/cloud-devops",
+      "specialisations": [
+        {
+          "id": "cloud-devops/devops",
+          "name": "DevOps",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/cloud-devops/devops"
+        },
+        {
+          "id": "cloud-devops/site-reliability-sre",
+          "name": "Site Reliability Engineering (SRE)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/cloud-devops/site-reliability-sre"
+        },
+        {
+          "id": "cloud-devops/platform-engineering",
+          "name": "Platform Engineering",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/cloud-devops/platform-engineering"
+        },
+        {
+          "id": "cloud-devops/infrastructure-engineering",
+          "name": "Infrastructure Engineering",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/cloud-devops/infrastructure-engineering"
+        },
+        {
+          "id": "cloud-devops/cloud-engineering",
+          "name": "Cloud Engineering",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/cloud-devops/cloud-engineering"
+        },
+        {
+          "id": "cloud-devops/cloud-architecture",
+          "name": "Cloud Architecture",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/cloud-devops/cloud-architecture"
+        },
+        {
+          "id": "cloud-devops/finops",
+          "name": "FinOps",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/cloud-devops/finops"
+        },
+        {
+          "id": "cloud-devops/solution-architecture",
+          "name": "Solutions Architecture",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/cloud-devops/solution-architecture"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "url": "https://wigiwork.com/browse-tech-talent/cybersecurity",
+      "specialisations": [
+        {
+          "id": "cybersecurity/security-operations",
+          "name": "Security Operations (SOC)",
+          "group": "Defensive Security (Blue Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/security-operations"
+        },
+        {
+          "id": "cybersecurity/incident-response",
+          "name": "Incident Response (DFIR)",
+          "group": "Defensive Security (Blue Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/incident-response"
+        },
+        {
+          "id": "cybersecurity/threat-detection",
+          "name": "Threat Detection & Intelligence",
+          "group": "Defensive Security (Blue Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/threat-detection"
+        },
+        {
+          "id": "cybersecurity/network-security",
+          "name": "Network Security",
+          "group": "Defensive Security (Blue Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/network-security"
+        },
+        {
+          "id": "cybersecurity/endpoint-security",
+          "name": "Endpoint Security (EDR/XDR)",
+          "group": "Defensive Security (Blue Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/endpoint-security"
+        },
+        {
+          "id": "cybersecurity/identity-access",
+          "name": "Identity & Access (IAM)",
+          "group": "Defensive Security (Blue Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/identity-access"
+        },
+        {
+          "id": "cybersecurity/penetration-testing",
+          "name": "Penetration Testing (Pentest)",
+          "group": "Offensive Security (Red Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/penetration-testing"
+        },
+        {
+          "id": "cybersecurity/red-team-operations",
+          "name": "Red Team Operations",
+          "group": "Offensive Security (Red Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/red-team-operations"
+        },
+        {
+          "id": "cybersecurity/vulnerability-research",
+          "name": "Vulnerability Research",
+          "group": "Offensive Security (Red Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/vulnerability-research"
+        },
+        {
+          "id": "cybersecurity/social-engineering-testing",
+          "name": "Social Engineering Testing",
+          "group": "Offensive Security (Red Team)",
+          "url": null
+        },
+        {
+          "id": "cybersecurity/malware-analyst",
+          "name": "Malware Analysis & Reverse Engineering",
+          "group": "Offensive Security (Red Team)",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/malware-analyst"
+        },
+        {
+          "id": "cybersecurity/security-engineering",
+          "name": "Security Engineering",
+          "group": "Security Engineering & Governance",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/security-engineering"
+        },
+        {
+          "id": "cybersecurity/application-security",
+          "name": "Application Security (AppSec)",
+          "group": "Security Engineering & Governance",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/application-security"
+        },
+        {
+          "id": "cybersecurity/cloud-security",
+          "name": "Cloud Security",
+          "group": "Security Engineering & Governance",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/cloud-security"
+        },
+        {
+          "id": "cybersecurity/devsecops",
+          "name": "DevSecOps",
+          "group": "Security Engineering & Governance",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/devsecops"
+        },
+        {
+          "id": "cybersecurity/security-architecture",
+          "name": "Security Architecture",
+          "group": "Security Engineering & Governance",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/security-architecture"
+        },
+        {
+          "id": "cybersecurity/governance-compliance",
+          "name": "Governance, Risk & Compliance (GRC)",
+          "group": "Security Engineering & Governance",
+          "url": "https://wigiwork.com/browse-tech-talent/cybersecurity/governance-compliance"
+        }
+      ]
+    },
+    {
+      "id": "product-delivery",
+      "name": "Product & Delivery",
+      "url": "https://wigiwork.com/browse-tech-talent/product-delivery",
+      "specialisations": [
+        {
+          "id": "product-delivery/core-product",
+          "name": "Core Product / Product Ownership",
+          "group": "Product Management",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/core-product"
+        },
+        {
+          "id": "product-delivery/technical-product",
+          "name": "Technical Product Management",
+          "group": "Product Management",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/technical-product"
+        },
+        {
+          "id": "product-delivery/growth-product",
+          "name": "Growth Product",
+          "group": "Product Management",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/growth-product"
+        },
+        {
+          "id": "product-delivery/platform-product",
+          "name": "Platform Product",
+          "group": "Product Management",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/platform-product"
+        },
+        {
+          "id": "product-delivery/fintech-product",
+          "name": "Payments & Fintech Product",
+          "group": "Product Management",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/fintech-product"
+        },
+        {
+          "id": "product-delivery/project-management",
+          "name": "Project Management",
+          "group": "Project & Delivery",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/project-management"
+        },
+        {
+          "id": "product-delivery/program-management",
+          "name": "Program Management / TPM",
+          "group": "Project & Delivery",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/program-management"
+        },
+        {
+          "id": "product-delivery/delivery-management",
+          "name": "Delivery Management",
+          "group": "Project & Delivery",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/delivery-management"
+        },
+        {
+          "id": "product-delivery/agile-delivery",
+          "name": "Agile Delivery (Scrum)",
+          "group": "Project & Delivery",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/agile-delivery"
+        },
+        {
+          "id": "product-delivery/business-analysis",
+          "name": "Business Analysis",
+          "group": "Project & Delivery",
+          "url": "https://wigiwork.com/browse-tech-talent/product-delivery/business-analysis"
+        }
+      ]
+    },
+    {
+      "id": "design-ux",
+      "name": "Design & UX",
+      "url": "https://wigiwork.com/browse-tech-talent/design-ux",
+      "specialisations": [
+        {
+          "id": "design-ux/product-design",
+          "name": "Product Design",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/product-design"
+        },
+        {
+          "id": "design-ux/ux-design",
+          "name": "UX Design",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/ux-design"
+        },
+        {
+          "id": "design-ux/ui-design",
+          "name": "UI Design",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/ui-design"
+        },
+        {
+          "id": "design-ux/design-systems",
+          "name": "Design Systems",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/design-systems"
+        },
+        {
+          "id": "design-ux/design-research",
+          "name": "UX Research",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/design-research"
+        },
+        {
+          "id": "design-ux/service-design",
+          "name": "Service Design",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/service-design"
+        },
+        {
+          "id": "design-ux/graphic-design",
+          "name": "Graphic Design",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/graphic-design"
+        },
+        {
+          "id": "design-ux/brand-design",
+          "name": "Brand Design",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/brand-design"
+        },
+        {
+          "id": "design-ux/marketing-design",
+          "name": "Marketing Design",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/marketing-design"
+        },
+        {
+          "id": "design-ux/motion-design",
+          "name": "Motion Design",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/motion-design"
+        },
+        {
+          "id": "design-ux/content-design",
+          "name": "Content Design (UX Writing)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/design-ux/content-design"
+        }
+      ]
+    },
+    {
+      "id": "fintech-trading",
+      "name": "Fintech & Trading",
+      "url": "https://wigiwork.com/browse-tech-talent/fintech-trading",
+      "specialisations": [
+        {
+          "id": "fintech-trading/quant-development",
+          "name": "Quant Development",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/quant-development"
+        },
+        {
+          "id": "fintech-trading/quant-research",
+          "name": "Quantitative Research",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/quant-research"
+        },
+        {
+          "id": "fintech-trading/trading-systems",
+          "name": "Trading Systems",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/trading-systems"
+        },
+        {
+          "id": "fintech-trading/risk-systems",
+          "name": "Risk Systems",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/risk-systems"
+        },
+        {
+          "id": "fintech-trading/payment-systems",
+          "name": "Payments",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/payment-systems"
+        },
+        {
+          "id": "fintech-trading/lending-credit",
+          "name": "Lending & Credit",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/lending-credit"
+        },
+        {
+          "id": "fintech-trading/core-banking-systems",
+          "name": "Core Banking",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/core-banking-systems"
+        },
+        {
+          "id": "fintech-trading/blockchain-web3",
+          "name": "Blockchain / Web3",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/blockchain-web3"
+        },
+        {
+          "id": "fintech-trading/compliance-regtech",
+          "name": "Compliance & RegTech",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/compliance-regtech"
+        },
+        {
+          "id": "fintech-trading/fin-crime-aml",
+          "name": "Financial Crime, Fraud & AML",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/fintech-trading/fin-crime-aml"
+        }
+      ]
+    },
+    {
+      "id": "qa-testing",
+      "name": "QA & Testing",
+      "url": "https://wigiwork.com/browse-tech-talent/qa-testing",
+      "specialisations": [
+        {
+          "id": "qa-testing/qa-manual",
+          "name": "Manual QA",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/qa-testing/qa-manual"
+        },
+        {
+          "id": "qa-testing/automation-qa",
+          "name": "Test Automation",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/qa-testing/automation-qa"
+        },
+        {
+          "id": "qa-testing/qa-engineering",
+          "name": "Quality Engineering (SDET)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/qa-testing/qa-engineering"
+        },
+        {
+          "id": "qa-testing/qa-performance",
+          "name": "Performance Testing",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/qa-testing/qa-performance"
+        },
+        {
+          "id": "qa-testing/qa-mobile",
+          "name": "Mobile Testing",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/qa-testing/qa-mobile"
+        },
+        {
+          "id": "qa-testing/qa-game",
+          "name": "Game Testing",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/qa-testing/qa-game"
+        }
+      ]
+    },
+    {
+      "id": "it-operations",
+      "name": "IT & Operations",
+      "url": "https://wigiwork.com/browse-tech-talent/it-operations",
+      "specialisations": [
+        {
+          "id": "it-operations/systems-eng-admin",
+          "name": "Systems Engineering & Admin",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/it-operations/systems-eng-admin"
+        },
+        {
+          "id": "it-operations/network-administration",
+          "name": "Network Engineering & NOC",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/it-operations/network-administration"
+        },
+        {
+          "id": "it-operations/telecom",
+          "name": "Telecommunications",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/it-operations/telecom"
+        },
+        {
+          "id": "it-operations/endpoint-device-management",
+          "name": "Endpoint & Device Management",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/it-operations/endpoint-device-management"
+        },
+        {
+          "id": "it-operations/database-administration-dba",
+          "name": "Database Administration (DBA)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/it-operations/database-administration-dba"
+        },
+        {
+          "id": "it-operations/enterprise-support",
+          "name": "Enterprise Applications (ERP / CRM)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/it-operations/enterprise-support"
+        },
+        {
+          "id": "it-operations/it-support-service",
+          "name": "IT Service Management (ITSM)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/it-operations/it-support-service"
+        },
+        {
+          "id": "it-operations/it-support-helpdesk",
+          "name": "IT Support",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/it-operations/it-support-helpdesk"
+        }
+      ]
+    },
+    {
+      "id": "hr-recruiting",
+      "name": "HR & Recruiting",
+      "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting",
+      "specialisations": [
+        {
+          "id": "hr-recruiting/talent-acquisition",
+          "name": "Talent Acquisition / Recruiting",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/talent-acquisition"
+        },
+        {
+          "id": "hr-recruiting/staffing-recruiting",
+          "name": "Agency & Staffing Recruiting",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/staffing-recruiting"
+        },
+        {
+          "id": "hr-recruiting/tech-recruiting",
+          "name": "Tech Recruiting & Sourcing",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/tech-recruiting"
+        },
+        {
+          "id": "hr-recruiting/hr-business",
+          "name": "HR Business Partner (HRBP)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/hr-business"
+        },
+        {
+          "id": "hr-recruiting/people-operations",
+          "name": "People Operations",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/people-operations"
+        },
+        {
+          "id": "hr-recruiting/employee-relations",
+          "name": "Employee Relations",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/employee-relations"
+        },
+        {
+          "id": "hr-recruiting/compensation-benefits",
+          "name": "Compensation & Benefits (C&B)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/compensation-benefits"
+        },
+        {
+          "id": "hr-recruiting/learning-development",
+          "name": "Learning & Development (L&D)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/learning-development"
+        },
+        {
+          "id": "hr-recruiting/hr-systems",
+          "name": "HR Systems (HRIS)",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/hr-systems"
+        },
+        {
+          "id": "hr-recruiting/people-analytics",
+          "name": "People Analytics",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/people-analytics"
+        },
+        {
+          "id": "hr-recruiting/employer-branding",
+          "name": "Employer Branding",
+          "group": null,
+          "url": "https://wigiwork.com/browse-tech-talent/hr-recruiting/employer-branding"
+        }
+      ]
+    }
+  ]
+}
