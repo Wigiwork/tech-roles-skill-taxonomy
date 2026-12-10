@@ -18,3 +18,35 @@ This is a snapshot of Wigiwork’s [public talent directory](https://wigiwork.co
 The [nested JSON](taxonomy.json) groups specialisations under each field. The [flat CSV](taxonomy.csv) contains one row per specialisation. IDs are namespaced by field, so the same label can occur in more than one field. A blank CSV value or JSON `null` indicates that the public directory supplies no subgroup or URL for that entry.
 
 [Tech roles](https://wigiwork.com/roles) · [Machine-readable site guide](https://wigiwork.com/llms.txt) · [Research index](https://wigiwork.github.io/)
+
+## Q4 2026 compensation estimates
+
+[Download the 104-role matrix](wigiwork_2026_104_tech_roles_compensation_taxonomy.csv).
+
+### Methodology
+
+This matrix provides normalized Q4 2026 compensation benchmark estimates for 104 specializations across 10 fields. Wigiwork's 10-cohort archive supplies the regional candidate asking ranges. Its public role taxonomy supplies specialization titles and URLs. The matrix applies 0% agency markup. The US columns give modeled annual base salary endpoints and midpoint in USD. The UK/DACH and Central and Eastern Europe columns give monthly direct B2B midpoints in EUR. The Latin American column gives the monthly direct B2B midpoint in USD. [Source benchmark archive](https://doi.org/10.5281/zenodo.24643471) · [Canonical role taxonomy](https://wigiwork.com/roles)
+
+For each field covered by the archive, the model averages lower and upper endpoints separately for each corridor. The IT Operations proxy uses 85% of a 60/40 Cloud & DevOps and QA & Testing blend. The HR & Tech Recruiting proxy uses 80% of a 60/40 Product & Delivery and QA & Testing blend. The model multiplies each role anchor by an editorial stack-complexity factor of 0.94 for operational, 1.00 for standard production, or 1.06 for advanced scope, followed by 1.08 for Staff / Principal. US endpoints round to $1,000 before computing the arithmetic midpoint. Direct B2B midpoints round to 100 units. The midpoint measures the center of a modeled band. The archive supplies no observed percentiles or accepted-offer statistics. Each canonical role or field link returned HTTP 200 at validation.
+
+### CSV columns
+
+| Column | Description |
+| --- | --- |
+| `role_id` | WIGI-001 through WIGI-104 in canonical taxonomy order. |
+| `field` | One of 10 Wigiwork fields. IT and HR use the matrix display names. |
+| `specialisation` | Canonical title with a field qualifier for each Solutions Architecture entry. |
+| `primary_stack_skills` | Representative tools and practices separated by a vertical bar. |
+| `seniority_band` | Modeled Senior (5–8 years) or Staff / Principal (8+ years) scope. |
+| `us_annual_base_min_usd` | Modeled lower endpoint of US annual base salary in USD. |
+| `us_annual_base_mid_usd` | Arithmetic midpoint of the modeled US annual base salary band in USD. |
+| `us_annual_base_max_usd` | Modeled upper endpoint of US annual base salary in USD. |
+| `uk_dach_monthly_b2b_mid_eur` | Modeled UK/DACH monthly direct B2B midpoint in EUR. |
+| `cee_monthly_b2b_mid_eur` | Modeled Central and Eastern Europe monthly direct B2B midpoint in EUR. |
+| `latam_monthly_b2b_mid_usd` | Modeled Latin America monthly direct B2B midpoint in USD. |
+| `canonical_hub_url` | Published Wigiwork role URL, or the field hub when the taxonomy provides no role URL. |
+
+### Publication
+
+- [Zenodo archive (10.5281/zenodo.25037513)](https://doi.org/10.5281/zenodo.25037513)
+- [Kaggle dataset](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix)

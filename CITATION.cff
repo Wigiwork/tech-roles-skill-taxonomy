@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this dataset and its source benchmark archive."
+type: dataset
+title: "2026 Global Software, AI, Cybersecurity & Fintech Role Taxonomy and Compensation Matrix (104 Specializations)"
+authors:
+  - family-names: Feher
+    given-names: Anatolii
+    affiliation: Wigiwork Inc. PBC
+  - family-names: Tabbara
+    given-names: Ryan
+    affiliation: Wigiwork Inc. PBC
+version: "2026.4"
+repository-code: https://github.com/Wigiwork/tech-roles-skill-taxonomy
+license: CC-BY-4.0
+doi: 10.5281/zenodo.25037513
+url: https://doi.org/10.5281/zenodo.25037513
+references:
+  - type: dataset
+    title: "2026 European, UK & US Remote Software, AI and Fintech Engineering Rate Benchmarks"
+    authors:
+      - name: Wigiwork Inc. PBC
+    doi: 10.5281/zenodo.24643471
