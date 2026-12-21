@@ -5,10 +5,11 @@ title: "2026 Global Software, AI, Cybersecurity & Fintech Role Taxonomy and Comp
 authors:
   - family-names: Feher
     given-names: Anatolii
-    affiliation: Wigiwork Inc. PBC
+    orcid: "https://orcid.org/0009-0007-4275-6905"
+    affiliation: "Wigiwork Inc. PBC"
   - family-names: Tabbara
     given-names: Ryan
-    affiliation: Wigiwork Inc. PBC
+    affiliation: "Wigiwork Inc. PBC"
 version: "2026.4"
 repository-code: https://github.com/Wigiwork/tech-roles-skill-taxonomy
 license: CC-BY-4.0
@@ -18,5 +19,11 @@ references:
   - type: dataset
     title: "2026 European, UK & US Remote Software, AI and Fintech Engineering Rate Benchmarks"
     authors:
-      - name: Wigiwork Inc. PBC
+      - family-names: Feher
+        given-names: Anatolii
+        orcid: "https://orcid.org/0009-0007-4275-6905"
+        affiliation: "Wigiwork Inc. PBC"
+      - family-names: Tabbara
+        given-names: Ryan
+        affiliation: "Wigiwork Inc. PBC"
     doi: 10.5281/zenodo.24643471
